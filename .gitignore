@@ -1,0 +1,15 @@
+# build output
+.build/
+dist/
+*.part
+# downloaded by setup.sh
+models/*.bin
+vendor/*
+!vendor/whisper.cpp-LICENSE
+# made by build.sh from the model's vocabulary
+Resources/everyday-words.txt
+# private, never in the repository
+personal/
+names/
+# Mac
+.DS_Store

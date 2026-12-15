@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>local.hornero.dictation</string>
+	<key>CFBundleName</key>
+	<string>Hornero</string>
+	<key>CFBundleDisplayName</key>
+	<string>Hornero</string>
+	<key>CFBundleExecutable</key>
+	<string>Hornero</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>26.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.productivity</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Hornero listens only while you hold the dictation key, and turns your speech into text on this Mac. No audio leaves your Mac or is saved.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Only used if you pick Apple's on-device speech model in Hornero's settings. Everything stays on this Mac.</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>Hornero, MIT licence. Speech model: OpenAI Whisper large-v3-turbo (MIT) via whisper.cpp (MIT).</string>
+</dict>
+</plist>
